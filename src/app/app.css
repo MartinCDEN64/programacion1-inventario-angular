@@ -1,0 +1,11 @@
+.cabecera {
+  background-color: darkblue;
+  color: white;
+  padding: 15px;
+  font-family: Arial;
+}
+
+a {
+  color: white;
+  margin-right: 15px;
+}

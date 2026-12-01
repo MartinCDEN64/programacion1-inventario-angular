@@ -1,0 +1,41 @@
+.pagina {
+  padding: 20px;
+  font-family: Arial;
+}
+
+input, select {
+  margin: 4px;
+  padding: 5px;
+}
+
+button {
+  margin: 4px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid gray;
+  padding: 6px;
+  text-align: center;
+}
+
+th {
+  background-color: lightgray;
+}
+
+.rojo {
+  color: red;
+  font-weight: bold;
+}
+
+.naranja {
+  color: orange;
+  font-weight: bold;
+}

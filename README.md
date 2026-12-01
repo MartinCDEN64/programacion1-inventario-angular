@@ -1,59 +1,66 @@
-# InventarioP1
+ Inventario de productos con Angular
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.0.
+Estudiante: Martín Nicolás Guerrero Guerrero
 
-## Development server
+Asignatura: Universidad Central del Ecuador - Facultad de Ciencias - Ciencia de Datos e Inteligencia Artificial - Programación I.
 
-To start a local development server, run:
+Descripción:
+Es una aplicación web en Angular para gestionar un inventario de 15 productos almacenados en un arreglo local. Permite agregar, buscar por ID, editar y eliminar productos con validaciones, ver una tabla con estados (Agotado / Stock bajo), filtrar por nombre o categoría y consultar indicadores del inventario.
 
-```bash
-ng serve
-```
+Requisitos.- 
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+- Node.js y npm
+- Angular CLI (`npm install -g @angular/cli`)
 
-## Code scaffolding
+Instalación y ejecución.-
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+npm install
+ng serve --open
 
-```bash
-ng generate component component-name
-```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
 
-```bash
-ng generate --help
-```
+Instrucciones de uso.-
 
-## Building
+1. En el menú, entra a Productos.
+2. Para agregar: llena el formulario y pulsa Agregar.
+3. Para editar: pulsa **Editar** en la fila, cambia los datos y pulsa Guardar cambios.
+4. Para eliminar: pulsa Eliminar y confirma.
+5. Para buscar: escribe un ID en Buscar por ID.
+6. Para filtrar: escribe en la caja de filtro un nombre o categoría.
 
-To build the project run:
+Capturas.- 
 
-```bash
-ng build
-```
+![Pantalla principal](capturas/image.png)
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+![Notificación AYUDA](capturas/image-1.png)
 
-## Running unit tests
+![Lista de Productos](capturas/image-2.png)
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+![Estados de Productos](capturas/image-3.png)
 
-```bash
-ng test
-```
+![Formulario LLeno](capturas/image-4.png)
 
-## Running end-to-end tests
+![Producto Agregado](capturas/image-5.png)
 
-For end-to-end (e2e) testing, run:
+![Precio Negativo](capturas/image-6.png)
 
-```bash
-ng e2e
-```
+![Stock Agotado](capturas/image-7.png)
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+![Pantalla Confirmacion Eliminar](capturas/image-8.png)
 
-## Additional Resources
+![Tabla sin el Producto Eliminado](capturas/image-9.png)
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+![Busqueda ID 3](capturas/image-10.png)
+
+![ID NO ENCONTRADO](capturas/image-11.png)
+
+![Estadistica Inical](capturas/image-12.png)
+
+![Estadísticas Modificadas](capturas/image-13.png)
+
+![Tabla Filtrada](capturas/image-14.png)
+
+![Tabla de Accesorios](capturas/image-15.png)
+
+
+

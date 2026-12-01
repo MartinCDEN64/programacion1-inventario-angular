@@ -1,0 +1,74 @@
+<div class="pagina">
+  <h2>Productos</h2>
+  <p>Cantidad total de productos: {{ total }}</p>
+
+ 
+  <h3>Estadisticas</h3>
+  <p>Unidades en existencia: {{ unidades }}</p>
+  <p>Valor del inventario: ${{ valorInventario }}</p>
+  <p>Precio maximo: ${{ precioMaximo }}</p>
+  <p>Productos con stock bajo: {{ stockBajo }}</p>
+
+  
+  <h3>Agregar / Editar producto</h3>
+  <input type="text" placeholder="Nombre" [(ngModel)]="nombre" />
+  <select [(ngModel)]="categoria">
+    <option value="">Categoria</option>
+    <option value="Computadoras">Computadoras</option>
+    <option value="Perifericos">Perifericos</option>
+    <option value="Accesorios">Accesorios</option>
+  </select>
+  <input type="number" placeholder="Precio" [(ngModel)]="precio" />
+  <input type="number" placeholder="Stock" [(ngModel)]="stock" />
+
+  @if (idEditar == 0) {
+    <button (click)="agregarProducto()">Agregar</button>
+  } @else {
+    <button (click)="guardarCambios()">Guardar cambios</button>
+  }
+
+  
+  <h3>Buscar por ID</h3>
+  <input type="number" placeholder="ID" [(ngModel)]="idBuscar" />
+  <button (click)="buscarProducto()">Buscar</button>
+  <p>{{ textoBusqueda }}</p>
+
+  
+  <h3>Lista de productos</h3>
+  <input type="text" placeholder="Filtrar por nombre o categoria" [ngModel]="filtro" (ngModelChange)="filtro = $event; filtrar()" />
+
+  
+  <table>
+    <tr>
+      <th>ID</th>
+      <th>Nombre</th>
+      <th>Categoria</th>
+      <th>Precio</th>
+      <th>Stock</th>
+      <th>Estado</th>
+      <th>Acciones</th>
+    </tr>
+    @for (p of productosMostrados; track p.id) {
+      <tr>
+        <td>{{ p.id }}</td>
+        <td>{{ p.nombre }}</td>
+        <td>{{ p.categoria }}</td>
+        <td>${{ p.precio }}</td>
+        <td>{{ p.stock }}</td>
+        <td>
+          @if (p.stock == 0) {
+            <span class="rojo">Agotado</span>
+          } @else if (p.stock < 5) {
+            <span class="naranja">Stock bajo</span>
+          } @else {
+            <span>Disponible</span>
+          }
+        </td>
+        <td>
+          <button (click)="editarProducto(p.id)">Editar</button>
+          <button (click)="eliminarProducto(p.id)">Eliminar</button>
+        </td>
+      </tr>
+    }
+  </table>
+</div>
